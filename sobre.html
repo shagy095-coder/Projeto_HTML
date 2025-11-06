@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o Projeto - Sangue Corrompido</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Sangue Corrompido</div>
+            <nav class="menu-container">
+                <ul class="menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="historia.html">História</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="sobre.html" class="ativo">Sobre o Projeto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="sobre">
+            <h1>Sobre o Projeto</h1>
+            <p>
+                O projeto <strong>"Sangue Corrompido: A Epidemia Virtual de Azeroth"</strong> foi criado para contar a história do famoso evento do 
+                <em>World of Warcraft</em> que chamou a atenção do mundo em 2005. 
+                Aqui reunimos informações, imagens e curiosidades sobre esse fenômeno que uniu o universo dos games e da ciência.
+            </p>
+        </section>
+
+        <section class="equipe">
+            <h2>Equipe de Desenvolvimento</h2>
+            <p>Este site foi desenvolvido por uma equipe dedicada ao aprendizado de HTML e CSS.</p>
+
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Função</th>
+                            <th>Contribuições</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Rodrigo</td>
+                            <td>Desenvolvimento HTML</td>
+                            <td>Criação das páginas e estrutura do site</td>
+                        </tr>
+                        <tr>
+                            <td>Caio</td>
+                            <td>Design CSS</td>
+                            <td>Estilo visual, cores e layout responsivo</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="contato">
+            <h2>Entre em Contato</h2>
+            <p>Envie suas dúvidas, sugestões ou comentários sobre o projeto:</p>
+
+            <form action="#" method="post" class="formulario">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                <div class="radio-group">
+                    <label>Você é jogador de WoW?</label>
+                    <div>
+                        <input type="radio" id="sim" name="jogador" value="Sim">
+                        <label for="sim">Sim</label>
+                        <input type="radio" id="nao" name="jogador" value="Não">
+                        <label for="nao">Não</label>
+                    </div>
+                </div>
+
+                <label for="origem">Como conheceu o projeto?</label>
+                <select name="origem" id="origem">
+                    <option value="amigo">Por um amigo</option>
+                    <option value="pesquisa">Pesquisando na internet</option>
+                    <option value="rede">Redes sociais</option>
+                    <option value="outros">Outros</option>
+                </select>
+
+                <div class="botoes-form">
+                    <input type="submit" value="Enviar Mensagem">
+                    <input type="reset" value="Limpar Campos">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Projeto Sangue Corrompido — desenvolvido por Rodrigo e Caio.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
